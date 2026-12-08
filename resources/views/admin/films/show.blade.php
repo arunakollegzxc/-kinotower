@@ -11,6 +11,7 @@
     </section>
     <div class="toolbar">
         <a href="{{ route('admin.films.edit', $film) }}">Изменить</a>
+        <a href="{{ route('admin.films.categories.index', $film) }}">Управлять жанрами</a>
         <a href="{{ route('admin.films.index') }}">К списку</a>
     </div>
 @endsection
