@@ -10,7 +10,7 @@ use Illuminate\Notifications\Notifiable;
 class User extends Authenticatable
 {
     /** @use HasFactory<\Database\Factories\UserFactory> */
-    use HasFactory, Notifiable, \Illuminate\Database\Eloquent\SoftDeletes;
+    use HasFactory, \Illuminate\Database\Eloquent\SoftDeletes, Notifiable;
 
     /**
      * The attributes that are mass assignable.
@@ -48,9 +48,9 @@ class User extends Authenticatable
     }
 
     public function gender(): \Illuminate\Database\Eloquent\Relations\BelongsTo
-{
-    return $this->belongsTo(Gender::class);
-}
+    {
+        return $this->belongsTo(Gender::class);
+    }
 
     public function reviews(): \Illuminate\Database\Eloquent\Relations\HasMany
     {
