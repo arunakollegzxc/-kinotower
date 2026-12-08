@@ -13,6 +13,7 @@
         <a href="{{ route('admin.films.edit', $film) }}">Изменить</a>
         <a href="{{ route('admin.films.categories.index', $film) }}">Управлять жанрами</a>
         <a href="{{ route('admin.reviews.index', ['film_id' => $film->id]) }}">Отзывы фильма</a>
+        <a href="{{ route('admin.ratings.index', ['film_id' => $film->id]) }}">Оценки фильма</a>
         <a href="{{ route('admin.films.index') }}">К списку</a>
     </div>
 @endsection

@@ -34,6 +34,7 @@
                 <a href="{{ route('admin.films.index') }}">Фильмы</a>
                 <a href="{{ route('admin.users.index') }}">Пользователи</a>
                 <a href="{{ route('admin.reviews.index') }}">Отзывы</a>
+                <a href="{{ route('admin.ratings.index') }}">Оценки</a>
             </nav>
         @endauth
         @if (session('status'))
