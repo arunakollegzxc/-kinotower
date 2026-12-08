@@ -23,6 +23,9 @@ Route::name('admin.')->group(function () {
         Route::get('users', [\App\Http\Controllers\Admin\UserController::class, 'index'])->name('users.index');
         Route::delete('users/{user}', [\App\Http\Controllers\Admin\UserController::class, 'destroy'])->name('users.destroy');
         Route::patch('users/{user}/restore', [\App\Http\Controllers\Admin\UserController::class, 'restore'])->name('users.restore');
+        Route::get('reviews', [\App\Http\Controllers\Admin\ReviewFilmController::class, 'index'])->name('reviews.index');
+        Route::patch('reviews/{review}/approved', [\App\Http\Controllers\Admin\ReviewFilmController::class, 'approved'])->name('reviews.approved');
+        Route::delete('reviews/{review}', [\App\Http\Controllers\Admin\ReviewFilmController::class, 'destroy'])->name('reviews.destroy');
         Route::get('/', [DashboardController::class, 'index'])
             ->name('dashboard');
 
