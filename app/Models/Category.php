@@ -13,8 +13,8 @@ class Category extends Model
 
     protected $fillable = ['name'];
 
-    public function movies(): HasMany
+    public function movies(): \Illuminate\Database\Eloquent\Relations\BelongsToMany
     {
-        return $this->hasMany(Movie::class);
+        return $this->belongsToMany(Movie::class);
     }
 }
