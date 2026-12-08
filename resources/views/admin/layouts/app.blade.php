@@ -26,6 +26,20 @@
     </header>
 
     <main class="container">
+        @auth('admin')
+            <nav class="menu" aria-label="Разделы админки">
+                <a href="{{ route('admin.dashboard') }}">Главная</a>
+                <a href="{{ route('admin.countries.index') }}">Страны</a>
+            </nav>
+        @endauth
+        @if (session('status'))
+            <div class="notice" role="status">{{ session('status') }}</div>
+        @endif
+        @if ($errors->any())
+            <div class="error" role="alert"><ul>
+                @foreach ($errors->all() as $error) <li>{{ $error }}</li> @endforeach
+            </ul></div>
+        @endif
         @yield('content')
     </main>
 </body>
