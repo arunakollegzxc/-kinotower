@@ -20,6 +20,9 @@ Route::name('admin.')->group(function () {
         Route::resource('films', \App\Http\Controllers\Admin\FilmController::class);
         Route::resource('films.categories', \App\Http\Controllers\Admin\CategoryFilmController::class)
             ->only(['index', 'create', 'store', 'destroy']);
+        Route::get('users', [\App\Http\Controllers\Admin\UserController::class, 'index'])->name('users.index');
+        Route::delete('users/{user}', [\App\Http\Controllers\Admin\UserController::class, 'destroy'])->name('users.destroy');
+        Route::patch('users/{user}/restore', [\App\Http\Controllers\Admin\UserController::class, 'restore'])->name('users.restore');
         Route::get('/', [DashboardController::class, 'index'])
             ->name('dashboard');
 
