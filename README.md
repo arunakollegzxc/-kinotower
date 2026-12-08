@@ -1,4 +1,22 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Kinotower — административная панель
+
+Репозиторий: https://github.com/arunakollegzxc/-kinotower
+
+Laravel 12 / PHP 8.4 / MySQL 8.4 / OSPanel.
+
+Реализованы CRUD стран, жанров и фильмов; фильтры и пагинация фильмов; назначение жанров;
+удаление и восстановление пользователей; одобрение и удаление отзывов; просмотр и удаление оценок.
+Все разделы защищены `auth:admin`. Формы используют CSRF и серверную валидацию.
+
+**Пошаговая инструкция по запуску, реализации всех семи заданий и коммитам:**
+[docs/STEP_BY_STEP.md](docs/STEP_BY_STEP.md).
+
+Начните с `composer install`, настройки собственного `.env` и `php artisan migrate --seed`.
+Для обновления существующей БД используется новая миграция: `migrate:fresh` не требуется.
+
+Ниже сохранена справочная информация исходного Laravel-проекта.
+
+---
 
 <p align="center">
 <a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
