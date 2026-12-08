@@ -30,6 +30,7 @@
             <nav class="menu" aria-label="Разделы админки">
                 <a href="{{ route('admin.dashboard') }}">Главная</a>
                 <a href="{{ route('admin.countries.index') }}">Страны</a>
+                <a href="{{ route('admin.categories.index') }}">Жанры</a>
             </nav>
         @endauth
         @if (session('status'))

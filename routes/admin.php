@@ -16,6 +16,7 @@ Route::name('admin.')->group(function () {
 
     Route::middleware('auth:admin')->group(function () {
         Route::resource('countries', \App\Http\Controllers\Admin\CountryController::class)->except('show');
+        Route::resource('categories', \App\Http\Controllers\Admin\CategoryController::class)->except('show');
         Route::get('/', [DashboardController::class, 'index'])
             ->name('dashboard');
 
